@@ -10,3 +10,4 @@ I'm trying to learn Git
 
 ## Learned in the Lesson
 - Git Tracks Changes in the file over time
+- Every Commit is a snapshot you can go back to
