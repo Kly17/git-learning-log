@@ -8,3 +8,5 @@ I'm trying to learn Git
 - Learn Branching and Learning
 - Push my work to Github
 
+## Learned in the Lesson
+- Git Tracks Changes in the file over time
